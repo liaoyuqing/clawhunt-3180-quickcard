@@ -1,0 +1,95 @@
+# 3180 · S4-TRAIN-026 运营主管速查卡 — 唯一结构化数据源
+# PDF 与 PPTX 都从本文件渲染；verify.py 也读本文件核对页面文本。
+meta:
+  title: 运营主管速查卡
+  subtitle: 会员空间平台 · 五类审批时限与风险升级路径
+  front_heading: 正面 · 五类审批与 AI 边界
+  back_heading: 背面 · 风险升级与认证检查
+
+front:
+  rejection_note: 驳回必须填写理由
+  approvals:
+    - name: 报价折扣
+      points:
+        - 核对折扣幅度是否落在授权区间内
+        - 核对折扣适用对象与适用条件是否清晰
+      sla: 1 个工作日内处理
+    - name: 合同特殊条款
+      points:
+        - 核对特殊条款是否与标准合同文本一致
+        - 核对条款责任、期限与解除条件是否明确
+      sla: 1 个工作日内处理
+    - name: L1 新人对外发送
+      points:
+        - 核对发送内容是否经新人本人复核
+        - 核对收件对象与发送范围是否正确
+      sla: 2 小时内处理
+    - name: 活动预算
+      points:
+        - 核对预算科目与活动范围是否对应
+        - 核对预算来源与使用边界是否明确
+      sla: 1 个工作日内处理
+    - name: 数据导出
+      points:
+        - 核对导出范围是否在授权数据范围内
+        - 核对导出用途与留痕记录是否完整
+      sla: 1 个工作日内处理
+  l1_checks:
+    - 是否含承诺或背书
+    - 是否涉及敏感需求
+    - 是否经新人本人复核
+    - 收件对象是否正确
+  ai_boundary:
+    - AI 输出进复核队列
+    - 不得直接对外发送
+    - AI 不计算金额
+
+back:
+  risks:
+    - name: 会员流失
+      actions:
+        - 核实会员流失信号并登记跟踪记录
+        - 安排专人回访并给出挽留动作
+      escalation: 连续两期活跃下滑或流失人数上升时升级给管理层
+    - name: 商机停滞
+      actions:
+        - 盘点停滞商机并补全跟进信息
+        - 明确下一步动作与跟进责任人
+      escalation: 商机停滞超过规定周期未推进时升级给管理层
+    - name: 投诉升级
+      actions:
+        - 核实投诉内容并记录处理过程
+        - 按时限给出处理结论并回告投诉人
+      escalation: 投诉超时未闭环或重复投诉时升级给管理层
+  certification:
+    L1:
+      - name: 基础信息完整
+        criterion: 会员基础资料与资质信息无缺失
+      - name: 对外身份一致
+        criterion: 对外展示名称与备案信息一致
+      - name: 联系渠道可用
+        criterion: 有效联系渠道可正常触达
+    L2:
+      - name: 服务交付达标
+        criterion: 约定服务项均按口径完成交付
+      - name: 数据使用合规
+        criterion: 数据使用范围与授权范围一致
+      - name: 结算对账清晰
+        criterion: 对账记录可查且结论明确
+    L3:
+      - name: 体系运行有效
+        criterion: 管理与流程体系按周期运行并留痕
+      - name: 改进机制闭环
+        criterion: 问题整改与复盘按周期闭环
+      - name: 风险控制到位
+        criterion: 风险识别与应对措施已落实
+  interventions:
+    - level: 提醒
+      trigger: 学习进度低于同期基准时
+      owner: 带教导师
+    - level: 带教面谈
+      trigger: 提醒后进度仍未回升时
+      owner: 运营主管
+    - level: 调整学习路径
+      trigger: 面谈后进度仍持续落后时
+      owner: 培训负责人
